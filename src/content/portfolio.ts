@@ -123,7 +123,7 @@ export const projects: ProjectItem[] = [
       'A practical AI side project focused on high-signal product UX and reliable behavior for real-world user decision support.',
     tags: ['iOS', 'AI Product', 'Consumer'],
     category: 'Side Projects',
-    link: 'https://testflight.apple.com/join/ZueE13da'
+    link: 'https://apps.apple.com/us/app/bitesafe/id6758557692'
   },
   {
     title: 'AI Travel Planner',
